@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "88du5HtlE+7QdZBNX9Sbp7X1jDuCzQX9eBqwVZoa6QE=",
+  "Source": "WebAPI_GoogleKeep",
+  "BasePath": "_content/WebAPI_GoogleKeep",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
